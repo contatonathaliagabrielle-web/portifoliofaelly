@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yrllis Faelly — Enfermagem &amp; Linha Cirúrgica</title>
+  <meta name="description" content="Portfólio profissional de Yrllis Faelly da Silva Santos — Enfermeira em formação (Unifacisa) e Técnica de Enfermagem com atuação em Linha Cirúrgica, Centro Cirúrgico, CME e OPME." />
+  <style>
+    :root {
+      --bg-main: #f4f8f9;
+      --bg-surface: #ffffff;
+      --bg-tint: #e6f4f5;
+      --border: #cbd9dd;
+      --primary: #0b4f60;
+      --primary-hover: #083a47;
+      --accent: #0f766e;
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #475569;
+      --focus-ring: #0f766e;
+      --font-scale: 1;
+      --shadow-sm: 0 2px 8px rgba(11, 79, 96, 0.06);
+      --shadow-md: 0 8px 24px rgba(11, 79, 96, 0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: calc(16px * var(--font-scale));
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      overflow-wrap: break-word;
+    }
+
+    /* Skip Link */
+    .skip-link {
+      position: absolute;
+      top: -120px;
+      left: 1rem;
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 0.75rem 1.25rem;
+      border-radius: 0 0 8px 8px;
+      font-weight: 700;
+      z-index: 200;
+      text-decoration: none;
+      transition: top 0.2s;
+    }
+
+    .skip-link:focus {
+      top: 0;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    [tabindex="-1"]:focus {
+      outline: 3px solid var(--focus-ring);
+      outline-offset: 3px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: rgba(255, 255, 255, 0.96);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(8px);
+    }
+
+    .nav-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0.95rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: var(--primary);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-monogram {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.15rem;
+      height: 2.15rem;
+      border-radius: 8px;
+      background-color: var(--primary);
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.15rem;
+      list-style: none;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .nav-links a {
+      color: var(--text-secondary);
+      padding: 0.25rem 0.15rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .a11y-controls {
+      display: flex;
+      gap: 0.35rem;
+    }
+
+    .a11y-btn {
+      background: var(--bg-main);
+      color: var(--primary);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.35rem 0.65rem;
+      min-width: 2.35rem;
+      min-height: 2.35rem;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .a11y-btn:hover {
+      background: var(--bg-tint);
+      border-color: var(--primary);
+    }
+
+    /* Main */
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2.25rem 1.5rem 4rem;
+    }
+
+    section {
+      margin-bottom: 3.75rem;
+      scroll-margin-top: 5.5rem;
+    }
+
+    /* Hero */
+    .hero {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-top: 5px solid var(--primary);
+      border-radius: 14px;
+      padding: 2.5rem 2.25rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: var(--bg-tint);
+      color: var(--primary);
+      border: 1px solid #b5dce0;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      font-size: clamp(1.9rem, 4.5vw, 2.7rem);
+      line-height: 1.18;
+      color: var(--text-primary);
+      margin-bottom: 0.65rem;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-subtitle {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 1.15rem;
+    }
+
+    .hero-lead {
+      font-size: 1.03rem;
+      color: var(--text-secondary);
+      max-width: 68ch;
+      margin-bottom: 1.75rem;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.75rem 1.4rem;
+      min-height: 2.8rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: background-color 0.2s, border-color 0.2s, transform 0.15s;
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: #ffffff;
+      border: 2px solid var(--primary);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-hover);
+      border-color: var(--primary-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-surface);
+      color: var(--primary);
+      border: 2px solid var(--primary);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-tint);
+    }
+
+    /* Headings */
+    h2 {
+      font-size: 1.55rem;
+      color: var(--primary);
+      margin-bottom: 1.25rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--border);
+      letter-spacing: -0.01em;
+    }
+
+    .section-intro {
+      color: var(--text-secondary);
+      max-width: 70ch;
+      margin-bottom: 1.5rem;
+    }
+
+    /* Cards Grid */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+      gap: 1.15rem;
+    }
+
+    .card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.45rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .card-kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+    }
+
+    .card h3 {
+      font-size: 1.12rem;
+      color: var(--text-primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+
+    /* Experience Timeline */
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+    }
+
+    .exp-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: 0 12px 12px 0;
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .exp-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .exp-org {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .exp-period {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--primary);
+      background-color: var(--bg-tint);
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .exp-role {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+
+    .exp-list {
+      padding-left: 1.2rem;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .exp-list li + li {
+      margin-top: 0.4rem;
+    }
+
+    /* Filter Tabs for Experience */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .filter-btn {
+      background-color: var(--bg-surface);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.45rem 1rem;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .filter-btn[aria-pressed="true"] {
+      background-color: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .exp-card.hidden {
+      display: none;
+    }
+
+    /* Education & Skills */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+      gap: 1.25rem;
+    }
+
+    .edu-item + .edu-item {
+      margin-top: 1.1rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .edu-title {
+      font-weight: 700;
+      color: var(--text-primary);
+      font-size: 1rem;
+    }
+
+    .edu-meta {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-top: 0.15rem;
+    }
+
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      list-style: none;
+      margin-top: 0.75rem;
+    }
+
+    .chip {
+      background-color: var(--bg-tint);
+      color: var(--primary);
+      border: 1px solid #b5dce0;
+      border-radius: 8px;
+      padding: 0.35rem 0.75rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    /* Contact */
+    .contact-box {
+      background-color: var(--primary);
+      color: #ffffff;
+      border-radius: 14px;
+      padding: 2.25rem 1.75rem;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+    }
+
+    .contact-box h2 {
+      color: #ffffff;
+      border: none;
+      margin-bottom: 0.5rem;
+      padding-bottom: 0;
+    }
+
+    .contact-box p {
+      color: #e2f1f3;
+      max-width: 58ch;
+      margin: 0 auto 1.5rem;
+    }
+
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .btn-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.75rem 1.4rem;
+      min-height: 2.8rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      background-color: #ffffff;
+      color: var(--primary);
+      border: 2px solid #ffffff;
+    }
+
+    .btn-light:hover {
+      background-color: var(--bg-tint);
+    }
+
+    .btn-outline-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.75rem 1.4rem;
+      min-height: 2.8rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      background-color: transparent;
+      color: #ffffff;
+      border: 2px solid rgba(255, 255, 255, 0.75);
+    }
+
+    .btn-outline-light:hover {
+      background-color: rgba(255, 255, 255, 0.12);
+      border-color: #ffffff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      * {
+        transition: none !important;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 1.75rem 1.35rem;
+      }
+      .exp-card,
+      .card {
+        padding: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+  <div id="a11y-status" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <header>
+    <div class="nav-container">
+      <a href="#inicio" class="brand" aria-label="Yrllis Faelly - Início">
+        <span class="brand-monogram" aria-hidden="true">YF</span>
+        <span>Yrllis Faelly</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a href="#atuacao">Atuação</a></li>
+          <li><a href="#experiencia">Experiência</a></li>
+          <li><a href="#formacao">Formação</a></li>
+          <li><a href="#competencias">Competências</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="a11y-controls" role="group" aria-label="Ajustar tamanho do texto">
+        <button type="button" class="a11y-btn" id="font-dec" aria-label="Diminuir tamanho da fonte">A-</button>
+        <button type="button" class="a11y-btn" id="font-reset" aria-label="Restaurar tamanho padrão da fonte">A</button>
+        <button type="button" class="a11y-btn" id="font-inc" aria-label="Aumentar tamanho da fonte">A+</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo-principal" tabindex="-1">
+    <!-- Hero -->
+    <section id="inicio" class="hero" aria-labelledby="titulo-principal">
+      <div class="badge-row">
+        <span class="badge">COREN Técnico de Enfermagem Ativo</span>
+        <span class="badge">Enfermagem · Unifacisa (Dez/2026)</span>
+        <span class="badge">Campina Grande, PB</span>
+      </div>
+      <h1 id="titulo-principal">Yrllis Faelly da Silva Santos</h1>
+      <p class="hero-subtitle">Enfermeira em Formação · Linha Cirúrgica, CME &amp; Controle de OPME</p>
+      <p class="hero-lead">
+        Profissional de saúde com sólida prática hospitalar em Centro Cirúrgico, Central de Material e Esterilização (CME) e gestão de OPME. Experiência em instituições de referência como Hospital Unimed e Hospital HELP, unindo rigor técnico, biossegurança e domínio dos sistemas Tasy e MV.
+      </p>
+      <div class="cta-row">
+        <a href="https://wa.me/5583988573756?text=Ol%C3%A1%20Yrllis%2C%20vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20oportunidades%20na%20Linha%20Cir%C3%BArgica." target="_blank" rel="noopener noreferrer" class="btn-primary">
+          Falar no WhatsApp
+        </a>
+        <a href="./curriculo_yrllis_faelly.pdf" download class="btn-secondary">
+          Baixar Currículo (PDF)
+        </a>
+      </div>
+    </section>
+
+    <!-- Áreas de Domínio -->
+    <section id="atuacao" aria-labelledby="titulo-atuacao">
+      <h2 id="titulo-atuacao">Pilares de Atuação na Linha Cirúrgica</h2>
+      <p class="section-intro">
+        Vivência prática nos bastidores que garantem a segurança do paciente e a eficiência do fluxo cirúrgico, da esterilização ao controle de materiais de alta complexidade.
+      </p>
+      <div class="card-grid">
+        <article class="card">
+          <p class="card-kicker">Biossegurança</p>
+          <h3>CME e Esterilização</h3>
+          <p>Processamento, esterilização, conferência e distribuição segura de materiais críticos e instrumentais para setores hospitalares.</p>
+        </article>
+
+        <article class="card">
+          <p class="card-kicker">Alta Complexidade</p>
+          <h3>Controle de OPME</h3>
+          <p>Conferência técnica, rastreabilidade e organização de Órteses, Próteses e Materiais Especiais para procedimentos cirúrgicos.</p>
+        </article>
+
+        <article class="card">
+          <p class="card-kicker">Assistência</p>
+          <h3>Centro Cirúrgico &amp; Instrumentação</h3>
+          <p>Formação em Instrumentação Cirúrgica e prática em rotinas operacionais de sala cirúrgica com foco em agilidade e precisão.</p>
+        </article>
+
+        <article class="card">
+          <p class="card-kicker">Tecnologia Hospitalar</p>
+          <h3>Sistemas Tasy e MV</h3>
+          <p>Domínio operacional dos principais sistemas de gestão hospitalar para registro, rastreabilidade e controle de fluxos clínicos.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experiência -->
+    <section id="experiencia" aria-labelledby="titulo-experiencia">
+      <h2 id="titulo-experiencia">Trajetória Hospitalar e Voluntária</h2>
+      <div class="filter-bar" role="group" aria-label="Filtrar experiências por categoria">
+        <button type="button" class="filter-btn" data-filter="todos" aria-pressed="true">Todas (6)</button>
+        <button type="button" class="filter-btn" data-filter="hospitalar" aria-pressed="false">Experiência Hospitalar (4)</button>
+        <button type="button" class="filter-btn" data-filter="voluntario" aria-pressed="false">Estágios Voluntários (2)</button>
+      </div>
+
+      <div class="timeline" id="lista-experiencias">
+        <article class="exp-card" data-category="hospitalar">
+          <div class="exp-header">
+            <h3 class="exp-org">Hospital Unimed</h3>
+            <span class="exp-period">2025 – Atual</span>
+          </div>
+          <p class="exp-role">Técnica de Enfermagem · CME / OPME</p>
+          <ul class="exp-list">
+            <li>Controle, conferência e rastreabilidade de OPME (Órteses, Próteses e Materiais Especiais).</li>
+            <li>Execução de rotinas de esterilização, preparo e distribuição de materiais críticos para o centro cirúrgico e demais setores hospitalares.</li>
+            <li>Registro e acompanhamento de processos nos sistemas hospitalares Tasy e MV.</li>
+          </ul>
+        </article>
+
+        <article class="exp-card" data-category="hospitalar">
+          <div class="exp-header">
+            <h3 class="exp-org">Hospital HELP</h3>
+            <span class="exp-period">2023 – Atual</span>
+          </div>
+          <p class="exp-role">Técnica de Enfermagem · CME e Centro Cirúrgico</p>
+          <ul class="exp-list">
+            <li>Atuação integrada nas rotinas de Centro Cirúrgico e Central de Material e Esterilização, garantindo disponibilidade e segurança dos instrumentais.</li>
+            <li>Prática contínua de processamento, esterilização e distribuição de materiais para setores hospitalares seguindo protocolos de biossegurança.</li>
+          </ul>
+        </article>
+
+        <article class="exp-card" data-category="hospitalar">
+          <div class="exp-header">
+            <h3 class="exp-org">Embraester</h3>
+            <span class="exp-period">2023 – 2024</span>
+          </div>
+          <p class="exp-role">Técnica de Enfermagem · CME</p>
+          <ul class="exp-list">
+            <li>Execução de rotinas técnicas de processamento e esterilização de materiais médico-hospitalares.</li>
+            <li>Acompanhamento de controle de qualidade e conformidade sanitária nos ciclos de esterilização.</li>
+          </ul>
+        </article>
+
+        <article class="exp-card" data-category="hospitalar">
+          <div class="exp-header">
+            <h3 class="exp-org">Hospital da FAP</h3>
+            <span class="exp-period">Mar/2023 – Jun/2023</span>
+          </div>
+          <p class="exp-role">Técnica de Enfermagem · Centro Cirúrgico</p>
+          <ul class="exp-list">
+            <li>Apoio técnico nas rotinas assistenciais e operacionais de Centro Cirúrgico, com foco em organização de sala, agilidade e segurança dos procedimentos.</li>
+          </ul>
+        </article>
+
+        <article class="exp-card" data-category="voluntario">
+          <div class="exp-header">
+            <h3 class="exp-org">Equipe de Bombeiros Civil</h3>
+            <span class="exp-period">2022 – Atual</span>
+          </div>
+          <p class="exp-role">Estágio Voluntário · Técnica de Enfermagem</p>
+          <ul class="exp-list">
+            <li>Apoio em atendimentos pré-hospitalares, prevenção e rotinas de resposta rápida, desenvolvendo adaptação e tomada de decisão sob pressão.</li>
+          </ul>
+        </article>
+
+        <article class="exp-card" data-category="voluntario">
+          <div class="exp-header">
+            <h3 class="exp-org">Motalab Laboratório</h3>
+            <span class="exp-period">2022</span>
+          </div>
+          <p class="exp-role">Estágio Voluntário · Técnica de Enfermagem</p>
+          <ul class="exp-list">
+            <li>Vivência prática em rotinas laboratoriais e apoio técnico aos procedimentos da unidade.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Formação e Cursos -->
+    <section id="formacao" aria-labelledby="titulo-formacao">
+      <h2 id="titulo-formacao">Formação Acadêmica e Qualificações</h2>
+      <div class="two-col">
+        <div class="card">
+          <p class="card-kicker">Formação Principal</p>
+          <div class="edu-item">
+            <p class="edu-title">Bacharelado em Enfermagem</p>
+            <p class="edu-meta">Unifacisa — Centro Universitário · 2022 – Dez/2026</p>
+          </div>
+          <div class="edu-item">
+            <p class="edu-title">Curso Técnico em Enfermagem</p>
+            <p class="edu-meta">Grau Técnico · 2021 – 2022 · COREN Ativo</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <p class="card-kicker">Cursos Complementares</p>
+          <div class="edu-item">
+            <p class="edu-title">Instrumentação Cirúrgica</p>
+            <p class="edu-meta">Grau Técnico · 2022</p>
+          </div>
+          <div class="edu-item">
+            <p class="edu-title">Formação de Bombeiro Civil</p>
+            <p class="edu-meta">Fire Life · 2022 – 2023</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Competências -->
+    <section id="competencias" aria-labelledby="titulo-competencias">
+      <h2 id="titulo-competencias">Competências Técnicas e Comportamentais</h2>
+      <div class="two-col">
+        <div class="card">
+          <p class="card-kicker">Técnicas &amp; Sistemas</p>
+          <h3>Domínio Clínico-Operacional</h3>
+          <ul class="chip-list">
+            <li class="chip">Linha Cirúrgica</li>
+            <li class="chip">Centro Cirúrgico</li>
+            <li class="chip">CME</li>
+            <li class="chip">Controle de OPME</li>
+            <li class="chip">Esterilização e Distribuição</li>
+            <li class="chip">Instrumentação Cirúrgica</li>
+            <li class="chip">Sistema Tasy</li>
+            <li class="chip">Sistema MV</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <p class="card-kicker">Perfil Profissional</p>
+          <h3>Habilidades Comportamentais</h3>
+          <ul class="chip-list">
+            <li class="chip">Boa Comunicação</li>
+            <li class="chip">Agilidade</li>
+            <li class="chip">Proatividade</li>
+            <li class="chip">Capacidade de Análise</li>
+            <li class="chip">Resolução de Problemas</li>
+            <li class="chip">Capacidade de Adaptação</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" aria-labelledby="titulo-contato">
+      <div class="contact-box">
+        <h2 id="titulo-contato">Vamos conversar?</h2>
+        <p>
+          Disponível para oportunidades como Enfermeira na Linha Cirúrgica (Centro Cirúrgico, CME e OPME) em Campina Grande e região.
+        </p>
+        <div class="contact-links">
+          <a href="https://wa.me/5583988573756?text=Ol%C3%A1%20Yrllis%2C%20vi%20seu%20portf%C3%B3lio%20profissional%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener noreferrer" class="btn-light">
+            WhatsApp: (83) 98857-3756
+          </a>
+          <a href="mailto:yrllisfaelly2015@gmail.com" class="btn-outline-light">
+            yrllisfaelly2015@gmail.com
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Yrllis Faelly da Silva Santos · Portfólio Profissional · Campina Grande, PB</p>
+  </footer>
+
+  <script>
+    // Controles de tamanho de fonte com aviso para leitores de tela
+    let scale = 1;
+    const root = document.documentElement;
+    const statusLive = document.getElementById("a11y-status");
+
+    function updateFontScale(newScale) {
+      scale = newScale;
+      root.style.setProperty("--font-scale", scale);
+      statusLive.textContent = `Tamanho do texto ajustado para ${Math.round(scale * 100)} por cento.`;
+    }
+
+    document.getElementById("font-inc").addEventListener("click", () => {
+      updateFontScale(Math.min(1.5, +(scale + 0.1).toFixed(1)));
+    });
+    document.getElementById("font-dec").addEventListener("click", () => {
+      updateFontScale(Math.max(0.9, +(scale - 0.1).toFixed(1)));
+    });
+    document.getElementById("font-reset").addEventListener("click", () => {
+      updateFontScale(1);
+    });
+
+    // Filtro de experiências (Todas / Hospitalar / Voluntários)
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const expCards = document.querySelectorAll(".exp-card");
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const filter = btn.getAttribute("data-filter");
+        filterButtons.forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+
+        let visibleCount = 0;
+        expCards.forEach((card) => {
+          const match = filter === "todos" || card.getAttribute("data-category") === filter;
+          card.classList.toggle("hidden", !match);
+          if (match) visibleCount++;
+        });
+
+        statusLive.textContent = `Exibindo ${visibleCount} experiências.`;
+      });
+    });
+  </script>
+</body>
+</html>
